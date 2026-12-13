@@ -13,7 +13,7 @@ abstract: Facilitate reproducible and archived projects.
 authors:
 - family-names: Rodo
   given-names: Miguel
-  email: rdxmig002@myuct.ac.za
+  email: miguel.rodo@outlook.com
   orcid: https://orcid.org/0000-0002-2036-4878
 preferred-citation:
   type: generic
@@ -21,7 +21,7 @@ preferred-citation:
   authors:
   - family-names: Rodo
     given-names: Miguel
-    email: rdxmig002@myuct.ac.za
+    email: miguel.rodo@outlook.com
     orcid: https://orcid.org/0000-0002-2036-4878
   url: https://satvilab.github.io/projr/
   abstract: Facilitate reproducible and archived projects.
@@ -30,7 +30,7 @@ url: https://satvilab.github.io/projr/
 contact:
 - family-names: Rodo
   given-names: Miguel
-  email: rdxmig002@myuct.ac.za
+  email: miguel.rodo@outlook.com
   orcid: https://orcid.org/0000-0002-2036-4878
 references:
 - type: software
